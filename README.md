@@ -12,7 +12,8 @@ A simple, full-stack expense tracker built with:
 ## 🚀 Features
 
 - Add, update, and delete expense entries
-- Track balances across accounts
+- Keep track of the expense by category type
+- Keep changes to your account without linking your bank account
 - GraphQL-based backend API
 - Lightweight, server-side rendered UI with Thymeleaf and HTMX
 - Relational DB support (H2 for dev, PostgreSQL for production)
